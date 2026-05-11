@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Resultado</h1>
+
+    <p>El nombre más largo es:</p>
+
+    <h2>{{ nombre }}</h2>
+
+    <p>Cantidad de caracteres: {{ cantidad }}</p>
+
+    <br>
+
+    <a href="/">
+        <button>Volver</button>
+    </a>
+
+</div>
+
+</body>
+</html>

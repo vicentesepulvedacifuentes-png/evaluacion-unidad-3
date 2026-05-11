@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 2</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Nombre Más Largo</h1>
+
+    <form action="/resultado2" method="POST">
+
+        <input type="text"
+               name="nombre1"
+               placeholder="Nombre 1">
+
+        <input type="text"
+               name="nombre2"
+               placeholder="Nombre 2">
+
+        <input type="text"
+               name="nombre3"
+               placeholder="Nombre 3">
+
+        <br><br>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
